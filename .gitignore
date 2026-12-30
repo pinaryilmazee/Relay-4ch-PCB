@@ -1,0 +1,30 @@
+# Altium gecici, yedek ve kilit dosyalari
+*.Backup
+*.Tmp
+*.lck
+*.ldf
+*.州
+History/
+__Previews/
+Project Logs for *
+
+# Yeniden uretilebilen cikti / uretim klasorleri (istege bagli)
+Project Outputs*/
+Release/
+*.OutJob
+*.REP
+*.PDF
+*.EXTREP
+*.DRR
+*.LDP
+*.GM*
+*.GB*
+*.GT*
+*.GKO
+*.TXT
+
+# OS ve editor kalintilari
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
